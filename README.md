@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://nixbot.brkn.lol/repos/github/pschmitt/anika-blue"><img src="https://nixbot.brkn.lol/repos/github/pschmitt/anika-blue/badge.svg?branch=main" alt="nixbot"></a>
+  <a href="https://build.brkn.lol/badge/anika-blue"><img src="https://build.brkn.lol/badge/anika-blue.svg" alt="circus"></a>
 </p>
 
 <h1 align="center">Anika Blue</h1>
