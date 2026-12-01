@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="128" height="128" alt="Anika Blue logo: a blue swatch">
+  <img src=".github/logo.svg" width="128" height="128" alt="Anika Blue logo: a blue swatch">
 </p>
 
 <p align="center">
